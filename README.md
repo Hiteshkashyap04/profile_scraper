@@ -77,15 +77,3 @@ The user must be logged in to the respective platform.
 Rate limiting is determined by the client's (browser's) access to the page, not the server.
 
 
----
-
-### Final Project Checklist
-
-Before you zip this up or push to GitHub, double-check your folder structure looks like this:
-
-```text
-multi-platform-scraper/
-│
-├── extension/          # Contains manifest.json, popup.html, popup.js, styles.css
-├── backend/            # Contains package.json, server.js, controllers/, scrapers/
-└── README.md           # The file we just created
