@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Profile Scraper Bridge",
+  "version": "1.0",
+  "description": "Captures HTML and sends it to the backend for processing.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Scrape Profile"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

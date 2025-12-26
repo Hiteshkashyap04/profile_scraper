@@ -1,0 +1,50 @@
+body {
+    width: 320px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 15px;
+    background-color: #f4f4f9;
+}
+
+.container {
+    text-align: center;
+}
+
+h3 { margin-top: 0; color: #333; }
+
+button {
+    background-color: #0073b1; /* LinkedIn Blueish */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    width: 100%;
+}
+
+button:hover { background-color: #005582; }
+
+#status-text {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.hidden { display: none; }
+
+#result-area {
+    margin-top: 15px;
+    text-align: left;
+    background: white;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+pre {
+    font-size: 11px;
+    white-space: pre-wrap; /* Wrap long JSON lines */
+    word-wrap: break-word;
+    color: #333;
+}
